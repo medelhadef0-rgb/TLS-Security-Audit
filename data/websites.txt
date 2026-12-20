@@ -1,0 +1,6 @@
+google.com
+github.com
+example.com
+expired.badssl.com
+self-signed.badssl.com
+
