@@ -48,7 +48,6 @@ def analyse_certificate(hostname):
         ).hexdigest().upper()
 
         # 3. Extract certificate information using OpenSSL
-        import subprocess
 
         command = [
             "openssl", "x509",

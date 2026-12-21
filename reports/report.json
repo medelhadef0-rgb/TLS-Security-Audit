@@ -1,6 +1,6 @@
 {
     "project": "TLS Security Audit",
-    "generated_at": "2026-12-20T15:40:12.310747+00:00",
+    "generated_at": "2026-12-21T11:46:42.715920+00:00",
     "total_websites": 5,
     "results": [
         {
@@ -85,60 +85,52 @@
             "website": "expired.badssl.com",
             "certificate": {
                 "website": "expired.badssl.com",
-                "certificate_found": true,
-                "subject": "OU=Domain Control Validated, OU=PositiveSSL Wildcard, CN=*.badssl.com",
-                "issuer": "C=GB, ST=Greater Manchester, L=Salford, O=COMODO CA Limited, CN=COMODO RSA Domain Validation Secure Server CA",
-                "not_before": "Apr  9 00:00:00 2015 GMT",
-                "not_after": "Apr 12 23:59:59 2015 GMT",
-                "expired": true,
+                "certificate_found": false,
+                "subject": null,
+                "issuer": null,
+                "not_before": null,
+                "not_after": null,
+                "expired": null,
                 "trusted": false,
                 "hostname_valid": null,
-                "fingerprint": "BA105CE02BAC76888ECEE47CD4EB7941653E9AC993B61B2EB3DCC82014D21B4F",
-                "self_signed": false,
-                "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1127)"
+                "fingerprint": null,
+                "self_signed": null,
+                "error": "[Errno 104] Connection reset by peer"
             },
             "tls_versions": {
-                "TLS 1.0": "SUPPORTED",
+                "TLS 1.0": "INCONCLUSIVE",
                 "TLS 1.1": "SUPPORTED",
                 "TLS 1.2": "SUPPORTED",
                 "TLS 1.3": "INCONCLUSIVE"
             },
             "problems": [
-                "Certificate has expired",
-                "Certificate is not trusted",
-                "Deprecated TLS 1.0 is supported",
-                "Deprecated TLS 1.1 is supported",
-                "Modern TLS support could not be fully verified"
+                "Certificate could not be retrieved"
             ]
         },
         {
             "website": "self-signed.badssl.com",
             "certificate": {
                 "website": "self-signed.badssl.com",
-                "certificate_found": true,
-                "subject": "C=US, ST=California, L=San Francisco, O=BadSSL, CN=*.badssl.com",
-                "issuer": "C=US, ST=California, L=San Francisco, O=BadSSL, CN=*.badssl.com",
-                "not_before": "Dec 15 21:00:26 2026 GMT",
-                "not_after": "Dec 14 21:00:26 2028 GMT",
-                "expired": false,
+                "certificate_found": false,
+                "subject": null,
+                "issuer": null,
+                "not_before": null,
+                "not_after": null,
+                "expired": null,
                 "trusted": false,
                 "hostname_valid": null,
-                "fingerprint": "B4FB96BC677413B082DD221C8022F2A39B75EE07B7252BDBD5957CCA6F10BEAE",
-                "self_signed": true,
-                "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1127)"
+                "fingerprint": null,
+                "self_signed": null,
+                "error": "[Errno 104] Connection reset by peer"
             },
             "tls_versions": {
                 "TLS 1.0": "SUPPORTED",
                 "TLS 1.1": "SUPPORTED",
-                "TLS 1.2": "SUPPORTED",
+                "TLS 1.2": "INCONCLUSIVE",
                 "TLS 1.3": "INCONCLUSIVE"
             },
             "problems": [
-                "Certificate is not trusted",
-                "Certificate appears to be self-signed",
-                "Deprecated TLS 1.0 is supported",
-                "Deprecated TLS 1.1 is supported",
-                "Modern TLS support could not be fully verified"
+                "Certificate could not be retrieved"
             ]
         }
     ]
